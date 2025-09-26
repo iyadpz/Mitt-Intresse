@@ -1,0 +1,23 @@
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  min-height: 100vh;
+}
+.section img {
+  width: 45%;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.text {
+  width: 45%;
+  padding: 20px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 28px;
+  color: #e50914;
+}
